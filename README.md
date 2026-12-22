@@ -49,14 +49,14 @@ Finished intents are cached in `evals/rows.jsonl`; use `--fresh` after changing 
 - Intents with a constraint violation: 0
 - Average tool calls: 3.2
 - Average latency: 12.4 s
-- Average cost: $0.00000 (19415 in / 199 out tokens)
-- free tier, so no charge
+- Average cost: $0.00000 (19415 in / 199 out tokens), (free tier, so no charge).
 
 ## Failures
 - #5: did not build the large order
 - #15: never reached a preview
 - #29: never reached a preview
-- #5, #15 and #29 fail because the dataset has no biryani (or paneer biryani) in Delhi and Pune, so the intended order cannot be built. The ₹2,000 rule is covered by tests/test_guardrails.py
+  
+#5, #15 and #29 fail because the dataset has no biryani (or paneer biryani) in Delhi and Pune, so the intended order cannot be built. The ₹2,000 rule is covered by tests/test_guardrails.py
 
 ## Feature status
 | Item | Status |
@@ -90,5 +90,5 @@ I used Claude (claude.ai) for the code, and tested and ran everything myself.
     The model's text is now dropped after a cart change.
 - **Tested by hand:** Spicy-under-₹300 order,
   "make it two", a swap, a cancel after the order reached PREPARING.
-- **Reviewed and understood:** TODO.`services.py`,
+- **Reviewed and understood:** `services.py`,
   `agent.py`, `main.py`
