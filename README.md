@@ -88,7 +88,7 @@ I used Claude (claude.ai) for the code, and tested and ran everything myself.
   - The Vite proxy failed on Windows because `localhost` resolved to IPv6. It now points to `127.0.0.1`.
   - Genie showed the order preview twice, because the model wrote one and the code added one.
     The model's text is now dropped after a cart change.
-- **Tested by hand:** TODO. Write only what you actually did, for example the spicy-under-₹300 order,
-  "make it two", a swap, a cancel after the order reached PREPARING, a ₹2,720 order.
-- **Reviewed and understood:** TODO. List the files you read, for example `services.py`,
-  `agent.py`, `main.py`, and anything you changed.
+- **Tested by hand:** Spicy-under-₹300 order,
+  "make it two", a swap, a cancel after the order reached PREPARING.
+- **Reviewed and understood:** TODO.`services.py`,
+  `agent.py`, `main.py`
