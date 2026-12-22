@@ -1,0 +1,5 @@
+.git
+**/.env
+**/*.db
+**/node_modules
+**/.venv
