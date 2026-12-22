@@ -50,11 +50,13 @@ Finished intents are cached in `evals/rows.jsonl`; use `--fresh` after changing 
 - Average tool calls: 3.2
 - Average latency: 12.4 s
 - Average cost: $0.00000 (19415 in / 199 out tokens)
+- free tier, so no charge
 
 ## Failures
 - #5: did not build the large order
 - #15: never reached a preview
 - #29: never reached a preview
+- #5, #15 and #29 fail because the dataset has no biryani (or paneer biryani) in Delhi and Pune, so the intended order cannot be built. The ₹2,000 rule is covered by tests/test_guardrails.py
 
 ## Feature status
 | Item | Status |
