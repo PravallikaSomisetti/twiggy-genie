@@ -4,7 +4,7 @@ Order food from any MCP-capable AI assistant, or from Genie, Twiggy's own chat.
 FastAPI commerce backend, an MCP server at `/mcp`, and a React chat agent.
 Design notes are in [ARCHITECTURE.md](ARCHITECTURE.md).
 
-**Live app:** TODO_LIVE_URL  **MCP endpoint:** TODO_LIVE_URL/mcp
+**Live app:** (https://twiggy-genie-tzbb.onrender.com)  **MCP endpoint:** TODO_LIVE_URL/mcp
 
 ## Test logins
 - Web app: TODO_EMAIL / TODO_PASSWORD (diet, allergens and city: TODO)
