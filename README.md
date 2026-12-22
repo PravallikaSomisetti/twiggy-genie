@@ -4,14 +4,14 @@ Order food from any MCP-capable AI assistant, or from Genie, Twiggy's own chat.
 FastAPI commerce backend, an MCP server at `/mcp`, and a React chat agent.
 Design notes are in [ARCHITECTURE.md](ARCHITECTURE.md).
 
-**Live app:** (https://twiggy-genie-tzbb.onrender.com)  **MCP endpoint:** (https://twiggy-genie-tzbb.onrender.com/mcp)
+**Live app:** https://twiggy-genie-tzbb.onrender.com  **MCP endpoint:** https://twiggy-genie-tzbb.onrender.com/mcp
 
 ## Test logins
 - Web app: sammy@gmail.com / pravalli (diet, allergens and city: veg, peanut, Bengaluru)
 - MCP or API token for automated tests (creates a fresh user each time):
 
 ```bash
-curl -X POST TODO_LIVE_URL/api/eval/token -H 'Content-Type: application/json' \
+curl -X POST https://twiggy-genie-tzbb.onrender.com/api/eval/token -H 'Content-Type: application/json' \
   -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
 ```
 
@@ -77,6 +77,7 @@ Finished intents are cached in `evals/rows.jsonl`; use `--fresh` after changing 
 - Allergies typed in chat are detected by English patterns. Profile allergens are the reliable path.
 - An outside MCP client cannot be forced to ask a human; the server guarantees a preview happened.
 - Dataset gaps: some intents ask for dishes a city does not have, and "Spice House 7" does not exist.
+- The free Render instance sleeps when idle, so the first request after a pause can take about a minute.
 
 ## AI usage log
 I used Claude (claude.ai) for the code, and tested and ran everything myself.
